@@ -43,7 +43,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 </style>
 <header class="nav"><div class="wrap">
   <a class="logo" href="#top" aria-label="SwapLockers home"><svg width="34" height="34" viewBox="0 0 30 30" aria-hidden="true"><path d="M6 12a9 9 0 0 1 16-4" fill="none" stroke="#3FA9A0" stroke-width="3.5" stroke-linecap="round"/><path d="M22 3v6h-6" fill="none" stroke="#3FA9A0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 18a9 9 0 0 1-16 4" fill="none" stroke="#6B3F8F" stroke-width="3.5" stroke-linecap="round"/><path d="M8 27v-6h6" fill="none" stroke="#6B3F8F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>SWAPLOCKERS<sup>™</sup></b></a>
-  <nav aria-label="Sections"><a href="#how">How it works</a><a href="#parents">For parents</a><a href="#bucks">Swap Bucks</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy</a></nav>
+  <nav aria-label="Sections"><a href="#how">How it works</a><a href="#parents">For parents</a><a href="#bucks">Swap Bucks</a><a href="about.html">Our story</a><a href="#contact">Contact</a><a href="#privacy">Privacy</a></nav>
 </div></header>
 
 <style>
@@ -125,7 +125,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 <section class="band par" id="parents"><div class="wrap">
   <div><h2>Built for parents to trust</h2><p class="intro">Kids love the hallway. Parents stay in charge of everything that matters: who trades, what's shared, and what ships.</p></div>
   <ul class="checks">
-    <li><b>Ages 13 and up, with a parent's OK</b>Kids under 13 can't join. For teens under 18, the locker stays hidden until a parent agrees to the rules from the email we send. Parents can see their teen's trades and messages from that same private link.</li>
+    <li><b>Ages 13 and up, with parents in the loop</b>Kids under 13 can't join. For ages 13 to 15, the locker stays hidden until a parent agrees to the rules from the email we send. Parents of 16- and 17-year-olds get a heads-up email. Every parent can see their teen's trades and messages from a private link.</li>
     <li><b>Private info stays private</b>Other kids see a locker name, number and country flag — never a real name, city or street. Shipping details go only to the other family, and only after both sides accept a trade. We recommend a work address.</li>
     <li><b>Photos are protected</b>Every photo is checked before anyone else can see it, photos show the item only, and the hidden location data phones add to pictures is removed.</li>
     <li><b>No meetups, ever</b>Every trade between kids ships by mail. Messages can't include phone numbers, emails, links, social media or addresses.</li>
@@ -190,8 +190,9 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
 <section class="band ab" id="about"><div class="wrap">
   <div>
     <h2>About us</h2>
-    <p style="margin-top:14px">SwapLockers was founded by <b>Marni</b> and <b>Julie</b>. The idea started in 2016 with a simple observation: kids' closets are full of great stuff they've outgrown, and other kids want exactly that stuff.</p>
+    <p style="margin-top:14px">SwapLockers was founded by <b>Marni</b> and <b>Julie</b>. It started about sixteen years ago in the car, when Dalton offered his penny board for Zak's Nike LeBrons, and both boys walked away happy.</p>
     <p style="margin-top:12px;color:var(--mute)">In 2026 we rebuilt SwapLockers from the ground up as a hallway of lockers kids can decorate, shop and trade from — with parents in the loop at every step. We're now running a family pilot and growing from there.</p>
+    <p style="margin-top:16px"><a class="btn p" href="about.html">Read our story →</a></p>
   </div>
   <div class="card" id="contact">
     <h3>Contact</h3>
@@ -212,11 +213,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
   <h2>Privacy policy</h2>
   <p style="margin-top:8px;color:var(--mute)">Last updated December 13, 2026 · Plain-language version</p>
   <h3>Who uses SwapLockers</h3>
-  <p>SwapLockers is for people 13 and older. We don't knowingly collect information from children under 13. If someone is under 18, a parent or guardian must agree to the rules by email before their locker goes live, and can see their teen's trades and messages from a private link.</p>
+  <p>SwapLockers is for people 13 and older. We don't knowingly collect information from children under 13. For ages 13 to 15, a parent or guardian must agree to the rules by email before the locker goes live. For 16 and 17, we email a parent so they know. Parents can see their teen's trades and messages from a private link.</p>
   <h3>What we collect</h3>
   <ul>
     <li><b>Locker details</b> anyone in the app can see: locker name, locker number, country, locker colors and decorations, the items in the locker (photos, names, value, condition), wish list, and trade history and ratings.</li>
-    <li><b>Private details</b> only the person, their parent and the SwapLockers team can see: name, email, mailing address and parent email, used for parent consent and shipping trades.</li>
+    <li><b>Private details</b> only the person, their parent and the SwapLockers team can see: name, email, mailing address and parent email, used for parent emails and shipping trades.</li>
     <li><b>Messages</b> sent to the SwapLockers team through the in-app help chat, reports and blocks.</li>
     <li><b>Photos</b> are checked before they're shown (by Google Cloud Vision), and location data is removed from every photo on upload. We don't collect precise location.</li>
   </ul>
@@ -243,5 +244,19 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:
   <span>© 2026 SwapLockers™ · TradeYa™</span>
   <span><a href="#privacy">Privacy</a> · <a href="#contact">Contact</a> · info@swaplockers.net</span>
 </div></footer>
+<script>
+// "Email us" opens the email app if there is one; it always copies the address too,
+// because on computers without an email program a mailto link does nothing.
+document.querySelectorAll('a[href^="mailto:"].btn').forEach(function (a) {
+  a.addEventListener('click', function () {
+    var addr = a.getAttribute('href').slice(7);
+    if (navigator.clipboard) navigator.clipboard.writeText(addr).catch(function () {});
+    var note = a.parentNode.querySelector('.copied');
+    if (!note) { note = document.createElement('span'); note.className = 'copied'; note.setAttribute('role', 'status');
+      note.style.cssText = 'margin-left:12px;font-weight:800;color:var(--tealD)'; a.after(note); }
+    note.textContent = 'Copied ' + addr + ' – paste it into your email';
+  });
+});
+</script>
 </body>
 </html>
